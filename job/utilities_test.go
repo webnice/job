@@ -59,7 +59,6 @@ func TestSafeCall(t *testing.T) {
 
 	f = func() error {
 		panic("OK")
-		return nil
 	}
 	if err = safeCall(f); err == nil {
 		t.Errorf("Error in safeCall()")
